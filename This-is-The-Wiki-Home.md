@@ -10,7 +10,7 @@
 * фвафыва
 * фвыа
 
-[Google](google.com)
+[Другая страничка Home](https://github.com/Jeevuz/TestWiki/wiki)
 
 и `код`
 
